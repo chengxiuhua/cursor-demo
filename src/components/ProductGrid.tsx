@@ -37,3 +37,4 @@ export const ProductGrid: FC<ProductGridProps> = ({ products, onAddToCart }) => 
 }
 
 
+
