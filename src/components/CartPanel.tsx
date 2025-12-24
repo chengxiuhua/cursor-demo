@@ -19,7 +19,7 @@ export const CartPanel: FC<CartPanelProps> = ({
   return (
     <aside className="cart-panel">
       <div className="cart-panel__header">
-        <h2>购物车</h2>
+        <h2>购物车222</h2>
         {hasItems && (
           <button
             type="button"
